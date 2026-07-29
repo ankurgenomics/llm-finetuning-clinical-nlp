@@ -15,8 +15,10 @@ Author: [Ankur Sharma](https://ankur-portfolio-v2-sandy.vercel.app) · [LinkedIn
 | 1 | SmolLM2-1.7B (general) | LoRA r-16 | 52% | 0.37% |
 | 2 | SmolLM2-1.7B (general) | QLoRA 4-bit NF4 | 58% | 0.37% |
 | 3 | BioMistral-7B (biomedical) | QLoRA 4-bit NF4 | **64.67%** | 0.19% |
+<img width="1536" height="1024" alt="Fig_Domain_pretraining_vs_fine_tuning" src="https://github.com/user-attachments/assets/15b23a75-2f64-4fb0-9811-7dd7f7ba53b5" />
 
 ![Domain Pretraining vs Fine-tuning Method](./images/bar_chart.png)
+<img width="1536" height="1024" alt="Figure_summary" src="https://github.com/user-attachments/assets/4d58a03c-23f8-4c68-847f-7cf4c70b2a9a" />
 
 ![Architecture and Comparison](./images/architecture.png)
 
