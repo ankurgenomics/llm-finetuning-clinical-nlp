@@ -1,0 +1,18 @@
+result_biomistral_qlora_s42.json(323 B)
+{
+  "model": "BioMistral/BioMistral-7B",
+  "mode": "qlora",
+  "seed": 42,
+  "accuracy": 0.6467,
+  "epochs": 3,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "max_seq_len": 256,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "comparison": {
+    "SmolLM2-1.7B_LoRA": 0.52,
+    "SmolLM2-1.7B_QLoRA": 0.58,
+    "BioMistral-7B_QLoRA": 0.6467
+  }
+}
